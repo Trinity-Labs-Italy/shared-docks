@@ -1,7 +1,7 @@
 {
   "properties": {
-    "roleName": "ProwlerRole",
-    "description": "Role used for checks that require read-only access to Azure resources and are not covered by the Reader role.",
+    "roleName": "TrinityRole",
+    "description": "Role used for assessment checks that require read-only access to Azure resources and are not covered by the Reader role.",
     "assignableScopes": [
       "/{'subscriptions', 'providers/Microsoft.Management/managementGroups'}/{Your Subscription or Management Group ID}"
     ],
